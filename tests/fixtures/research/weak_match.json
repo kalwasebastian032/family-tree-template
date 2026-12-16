@@ -1,0 +1,22 @@
+{
+  "source": {
+    "title": "Geneteka index entry: death of Józef Zieliński, parafia Kielce (FICTIONAL)",
+    "kind": "index",
+    "archive": "Geneteka (index only, fictional example)",
+    "url": "https://example.org/fictional/geneteka/row/1",
+    "access_date": "2026-12-11",
+    "quay": 2,
+    "excerpt": "Zieliński Józef — zgon — Kielce — brak roku i rodziców w indeksie"
+  },
+  "claims": [
+    {
+      "role": "deceased",
+      "given": "Józef",
+      "surname": "Zieliński",
+      "event": "DEAT",
+      "page": "Geneteka index row",
+      "quay": 2,
+      "death": {"place": "Kielce"}
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "genealogy": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "genealogy-mcp==0.8.2"
+      ],
+      "env": {}
+    }
+  }
+}

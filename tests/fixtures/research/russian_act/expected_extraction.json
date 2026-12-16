@@ -1,0 +1,33 @@
+{
+  "source": {
+    "title": "Akt zgonu nr 12/1901, Wąchock — Wojciech Zieliński (FICTIONAL, Russian-language act)",
+    "kind": "document",
+    "archive": "Archiwum Państwowe w Kielcach (fictional example)",
+    "signature": "zesp. 999 Akta stanu cywilnego parafii rzymskokatolickiej w Wąchocku, sygn. 132",
+    "act": "12",
+    "access_date": "2026-12-11",
+    "language": "ru",
+    "confidence": "high for names, dates and places; medium for the priest's signature (illegible)",
+    "quay": 3,
+    "transcription": "№ 12. Вонхоцк.\nСостоялось в посаде Вонхоцке шестого (девятнадцатого) марта тысяча девятьсот первого года в десять часов утра. Явились Ян Мазур, сорока лет, и Антоний Гонсёр, пятидесяти лет, земледельцы, жительствующие в Вонхоцке, и объявили, что вчерашнего дня в пять часов вечера умер в Вонхоцке Войцех Зелинский, шестидесяти одного года от роду, земледелец, родившийся в Вонхоцке, сын покойных Матвея и Екатерины супругов Зелинских, оставив после себя вдову Марианну урожденную Вуйцик. По удостоверении о кончине Войцеха Зелинского акт сей объявляющим неграмотным прочитан и нами только подписан.\nКсендз (подпись неразборчива), исполняющий обязанности чиновника гражданского состояния.",
+    "translation": "Nr 12. Wąchock.\nDziało się w osadzie Wąchock szóstego (dziewiętnastego) marca tysiąc dziewięćset pierwszego roku o godzinie dziesiątej rano. Stawili się Jan Mazur, lat czterdzieści, i Antoni Gąsior, lat pięćdziesiąt, rolnicy zamieszkali w Wąchocku, i oświadczyli, że wczorajszego dnia o godzinie piątej wieczorem zmarł w Wąchocku Wojciech Zieliński, lat sześćdziesiąt jeden, rolnik, urodzony w Wąchocku, syn zmarłych Mateusza i Katarzyny małżonków Zielińskich, pozostawiwszy po sobie wdowę Mariannę z domu Wójcik. Po naocznym przekonaniu się o zgonie Wojciecha Zielińskiego akt ten stawającym niepiśmiennym przeczytany i przez nas tylko podpisany.\nKsiądz (podpis nieczytelny), pełniący obowiązki urzędnika stanu cywilnego.",
+    "excerpt": "умер в Вонхоцке Войцех Зелинский, шестидесяти одного года от роду ... оставив после себя вдову Марианну урожденную Вуйцик (zmarł w Wąchocku Wojciech Zieliński, lat 61 ... pozostawił wdowę Mariannę z domu Wójcik). Date 6/19 March 1901: Julian/Gregorian; death on 18 March 1901 (Gregorian).",
+    "notes": "Age 61 at death in 1901 gives birth ABT 1840. Parents' names (Mateusz, Katarzyna) are new information, not yet in the tree."
+  },
+  "claims": [
+    {
+      "role": "deceased",
+      "given": "Войцех",
+      "surname": "Зелинский",
+      "sex": "M",
+      "event": "DEAT",
+      "page": "akt 12/1901",
+      "quay": 3,
+      "birth": {"date": "ABT 1840", "place": "Вонхоцк"},
+      "death": {"date": "18 MAR 1901", "place": "Вонхоцк"},
+      "father": {"given": "Матвей", "surname": "Зелинский"},
+      "mother": {"given": "Екатерина"},
+      "spouse": {"given": "Марианна", "surname": "Вуйцик"}
+    }
+  ]
+}

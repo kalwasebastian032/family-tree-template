@@ -1,0 +1,62 @@
+{
+  "request_id": "R0001",
+  "source": {
+    "title": "Geneteka: małżeństwo Stanisław Zieliński i Helena Żak, Skarżysko-Kamienna 1922, akt 41 (FICTIONAL)",
+    "kind": "index",
+    "archive": "Geneteka (screenshot transcribed by the user)",
+    "act": "41",
+    "access_date": "2026-12-11",
+    "language": "pl",
+    "confidence": "high",
+    "quay": 2,
+    "excerpt": "Pan młody: Stanisław Zieliński, ojciec Józef, matka Agnieszka Łukasik; Panna młoda: Helena Żak, ojciec Michał, matka Rozalia Nowak"
+  },
+  "claims": [
+    {
+      "role": "groom",
+      "given": "Stanisław",
+      "surname": "Zieliński",
+      "event": "MARR",
+      "page": "akt 41/1922",
+      "quay": 2,
+      "father": {
+        "given": "Józef"
+      },
+      "mother": {
+        "given": "Agnieszka",
+        "surname": "Łukasik"
+      },
+      "spouse": {
+        "given": "Helena",
+        "surname": "Żak"
+      },
+      "marriage": {
+        "date": "1922",
+        "place": "Skarżysko-Kamienna"
+      }
+    },
+    {
+      "role": "bride",
+      "given": "Helena",
+      "surname": "Żak",
+      "event": "MARR",
+      "page": "akt 41/1922",
+      "quay": 2,
+      "father": {
+        "given": "Michał"
+      },
+      "mother": {
+        "given": "Rozalia",
+        "surname": "Nowak"
+      },
+      "spouse": {
+        "given": "Stanisław",
+        "surname": "Zieliński"
+      },
+      "marriage": {
+        "date": "1922",
+        "place": "Skarżysko-Kamienna"
+      }
+    }
+  ]
+}

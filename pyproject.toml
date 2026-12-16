@@ -1,0 +1,19 @@
+[project]
+name = "family-tree"
+version = "0.1.0"
+description = "Conversation-driven family tree: GEDCOM 5.5.1 source of truth, deterministic CLI, evidence folders."
+requires-python = ">=3.12"
+dependencies = ["ged4py>=0.5.5"]
+
+[project.scripts]
+ft = "family_tree.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

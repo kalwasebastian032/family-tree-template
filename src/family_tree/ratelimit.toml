@@ -1,0 +1,52 @@
+# Minimum gap in seconds between two queries/actions on one service, for all threads and
+# processes together, and the limits per research session. Read by `ft ratelimit`.
+# A service that is not listed is refused: read its terms first (DECISIONS.md #36), then add it.
+
+[limits]
+browser = 40          # built-in browser actions per session (DECISIONS #50)
+external = 60         # API / fetch queries per session
+lease_seconds = 600   # an unused browser lease expires after this (crashed agent)
+
+# --- built-in browser ---
+[services.geneteka]
+gap = 120             # robots.txt Crawl-delay
+browser = true
+
+[services.geneteka-form]
+gap = 10              # filling in the form on a loaded page: an action, but no request to the server
+browser = true
+
+[services.szukajwarchiwach]
+gap = 10
+browser = true
+
+[services.skanoteka]
+gap = 60              # robots.txt Crawl-delay (DECISIONS.md #36)
+browser = true
+
+[services.metryki]
+gap = 10
+browser = true
+
+# --- API / fetch. docs/mcp-review.md names no limits; these are our own cautious values ---
+[services.wikitree]
+gap = 10              # answered 429 to 4 parallel calls (research/log.md #15-#18)
+
+[services.internet_archive]
+gap = 5
+
+[services.open_archives]
+gap = 5
+
+[services.gallica]
+gap = 5
+
+[services.wikidata]
+gap = 5               # place_history
+
+[services.fetch]
+gap = 5               # any other public page read with WebFetch
+
+# --- never automated ---
+[services.familysearch]
+refused = "terms forbid automated access and a login is needed: file a request"

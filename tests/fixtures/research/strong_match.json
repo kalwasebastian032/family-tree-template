@@ -1,0 +1,29 @@
+{
+  "source": {
+    "title": "Akt urodzenia nr 18/1868, parafia Wąchock (FICTIONAL)",
+    "kind": "document",
+    "archive": "Archiwum Państwowe w Kielcach (fictional example)",
+    "signature": "zesp. 999 Akta stanu cywilnego parafii rzymskokatolickiej w Wąchocku, sygn. 99",
+    "act": "18",
+    "url": "https://example.org/fictional/scan/18",
+    "access_date": "2026-12-11",
+    "language": "pl",
+    "confidence": "high",
+    "quay": 3,
+    "excerpt": "Działo się w Wąchocku dnia 16 lutego 1868 ... stawił się Wojciech Zieliński, rolnik ... okazał dziecię płci męskiej urodzone dnia 14 lutego ... z jego małżonki Marianny z Wójcików ... nadano imię Józef."
+  },
+  "claims": [
+    {
+      "role": "child",
+      "given": "Józef",
+      "surname": "Zieliński",
+      "sex": "M",
+      "event": "BIRT",
+      "page": "akt 18/1868",
+      "quay": 3,
+      "birth": {"date": "14 FEB 1868", "place": "Wąchock"},
+      "father": {"given": "Wojciech", "surname": "Zieliński"},
+      "mother": {"given": "Marianna", "surname": "Wójcik"}
+    }
+  ]
+}

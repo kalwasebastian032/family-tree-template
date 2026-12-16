@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__genealogy__project_save",
+      "mcp__genealogy__project_transfer",
+      "mcp__genealogy__project_log",
+      "mcp__genealogy__project_coverage",
+      "mcp__genealogy__project_policy"
+    ]
+  },
+  "sandbox": { "filesystem": { "allowWrite": ["~/.config/family-tree"] } },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && { .venv/bin/ft status 2>&1 || echo 'ft status failed: run uv sync, then uv run ft status'; }",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}
